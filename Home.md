@@ -10,14 +10,14 @@ To reproduce the experiments presented by the paper, follow the next steps:
 
 4. Unzip the downloaded file (one folder called Swarm_Original will be created)
 
-5. Inside this directory created, 4 main files (.nlogo) can be found:
+5. Four main files (.nlogo) can be found inside the directory created:
 
-* swarm-gap-antecipado.nlogo (original swarm-gap algorithm)
+          * swarm-gap-antecipado.nlogo (original swarm-gap algorithm)
 
-* swarm-gap-loop_antecipado.nlogo (AL algorithm)
+          * swarm-gap-loop_antecipado.nlogo (AL algorithm)
 
-* swarm-gap-loop-limite.nlogo (LAL algorithm)
+          * swarm-gap-loop-limite.nlogo (LAL algorithm)
 
-* swarm-gap-loop-ordenado.nlogo (SAL algorithm)
+          * swarm-gap-loop-ordenado.nlogo (SAL algorithm)
 
-6. After open, in NetLogo, one of those files, you can access (in the main screen of NetLogo) all dependences and other files used. This access can be done through the INCLUDE tab function. The files included share resources and functions .
+6. After open one of then (per time), in NetLogo, you can access (in the main screen of NetLogo) all dependences and other files used. This access can be done through the INCLUDE tab function that is seen when it is chosen CODE tab. The files included share resources and functions among then.
