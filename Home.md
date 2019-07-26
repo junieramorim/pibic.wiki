@@ -1,4 +1,4 @@
-# Replication How To
+# Reproduction How To
 
 To reproduce the experiments presented by the paper, follow the next steps:
 
