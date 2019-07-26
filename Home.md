@@ -1,1 +1,6 @@
 # How To
+
+To reproduce the experiments presented by the paper, follow the next steps:
+
+1. Download NetLogo ([click here](https://ccl.northwestern.edu/netlogo/download.shtml)). **ATTENTION**: The required version is 5.3.1. The simulation does not work well in the web version.
+
