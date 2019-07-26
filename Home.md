@@ -6,7 +6,7 @@ To reproduce the experiments presented by the paper, follow the next steps:
 
 2. Install NetLogo in your machine following the installation instructions of the NetLogo Website.
 
-3. Download the source code from the repository (folder /source/Swarm_Original.zip)
+3. Download the source code from the repository (folder /source/original_algorithm.zip)
 
 4. Unzip the downloaded file (one folder called Swarm_Original will be created)
 
@@ -26,4 +26,4 @@ To reproduce the experiments presented by the paper, follow the next steps:
 
 # Replication How To
 
-To reproduce the original experiment that propose a new approach in dynamic scenario, just follow similar steps shown previously, only changing the source code package to 
+To reproduce the original experiment that propose a new approach in dynamic scenario, just follow similar steps shown previously, only changing the source code package to _**modified_algoritm.zip**_
