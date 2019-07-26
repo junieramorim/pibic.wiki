@@ -6,4 +6,8 @@ To reproduce the experiments presented by the paper, follow the next steps:
 
 2. Install NetLogo in your machine following the installation instructions of the NetLogo Website.
 
-3. Download the source code from this repository (folder /
+3. Download the source code from the repository (folder /source/Swarm_Original.zip)
+
+4. Unzip the downloaded file
+
+5. 
